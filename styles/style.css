@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #202329;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background-color: #3c3e44;
+}
+
+header h1 {
+    color: #97ce4c;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+.controles {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #97ce4c;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#mensaje {
+    margin: 15px 0;
+}
+
+#contenedor-personajes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: #3c3e44;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tarjeta img {
+    width: 100%;
+    display: block;
+}
+
+.tarjeta-info {
+    padding: 15px;
+}
+
+.tarjeta h3 {
+    color: #97ce4c;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    #contenedor-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .controles {
+        flex-direction: column;
+    }
+
+    #contenedor-personajes {
+        grid-template-columns: 1fr;
+    }
+}
