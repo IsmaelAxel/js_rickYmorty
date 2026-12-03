@@ -7,7 +7,7 @@ export const obtenerPersonajes = async () => {
         const respuesta = await fetch(API)
 
         if (!respuesta.ok) {
-            throw new error("No se pudieron obtener los personajes")
+            throw new Error("No se pudieron obtener los personajes")
         }
 
         const datos = await respuesta.json()
